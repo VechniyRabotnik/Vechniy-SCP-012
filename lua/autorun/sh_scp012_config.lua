@@ -1,0 +1,65 @@
+
+CreateConVar("scp012_language", "en", {FCVAR_ARCHIVE, FCVAR_REPLICATED, FCVAR_NOTIFY}, "Language for SCP-012 (en, ru, fr, de, cn, es)")
+
+SCP012_LANG = {
+    ["en"] = {
+        "Finish it...",
+        "Write it down...",
+        "Your blood will complete the song...",
+        "Complete the masterpiece...",
+        "Do not resist...",
+        "The music demands sacrifice...",
+        "You cannot escape the melody...",
+        "Bleed for the notes...",
+    },
+    ["ru"] = {
+        "Закончи её...",
+        "Напиши это...",
+        "Ваша кровь завершит песнь...",
+        "Дополни произведение...",
+        "Не сопротивляйся...",
+        "Музыка требует жертвы...",
+        "Ты не сможешь убежать от мелодии...",
+        "Пролей кровь ради нот...",
+    },
+    ["fr"] = {
+        "Finis-le...",
+        "Écris-le...",
+        "Ton sang achèvera la chanson...",
+        "Complète le chef-d'œuvre...",
+        "Ne résiste pas...",
+        "La musique exige un sacrifice...",
+        "Tu ne peux pas échapper à la mélodie...",
+        "Saigne pour les notes...",
+    },
+    ["de"] = {
+        "Beende es...",
+        "Schreib es auf...",
+        "Dein Blut wird das Lied vollenden...",
+        "Vervollständige das Meisterwerk...",
+        "Widerstehe nicht...",
+        "Die Musik fordert ein Opfer...",
+        "Du kannst der Melodie nicht entkommen...",
+        "Blute für die Noten...",
+    },
+    ["cn"] = { 
+        "完成它...",
+        "把它写下来...",
+        "你的血将完成这首歌...",
+        "补全这部杰作...",
+        "不要抗拒...",
+        "音乐需要牺牲...",
+        "你无法逃避旋律...",
+        "为音符流血...",
+    },
+    ["es"] = {
+        "Termínalo...",
+        "Escríbelo...",
+        "Tu sangre completará la canción...",
+        "Completa la obra maestra...",
+        "No resistas...",
+        "La música exige un sacrificio...",
+        "No puedes escapar de la melodía...",
+        "Sangra por las notas...",
+    }
+}
